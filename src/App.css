@@ -104,11 +104,3 @@
     --text-preset-9--line-height: 1.1;
     --text-preset-9--font-weight: 400;
 }
-
-
-/* como usar?
-class = "bg-blue-100"
-ou
-style="background-color: var(--color-blue-100)"
-
-*/
