@@ -16,19 +16,22 @@ export default function GreetingSection({ userName = '' }: IProps) {
   }, [today]);
 
   return (
-    <div>
-      <div>
-        <h6>
-          Hello, <span>{userName}</span>
+    <div className="flex flex-col items-center">
+      <div className="mb-4 text-preset-4">
+        <h6 className="flex wrap-break-word text-center text-blue-600 font-bold">
+          Hello <span> , {userName}!</span>
         </h6>
       </div>
-      <div>
-        <h3>How are you feeling today?</h3>
+      <div className="mb-4">
+        <h3 className="flex wrap-break-word text-center text-neutral-900 text-preset-1-mobile font-bold">
+          How are you feeling today?
+        </h3>
       </div>
       <div>
-        <p>
-          <span> {today} </span>
-        </p>
+        <span className="flex wrap-break-word text-center text-preset-6">
+          {' '}
+          {today}{' '}
+        </span>
       </div>
     </div>
   );
