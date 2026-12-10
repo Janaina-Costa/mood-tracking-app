@@ -25,6 +25,7 @@
      "react/jsx-props-no-spreading":"off",
      "no-empty":["error", {"allowEmptyCatch":true}],
      "react/jsx-no-bind":"off",
+     "react/button-has-type":"off",
      "import/extensions":[
       "error",
       "ignorePackages",
