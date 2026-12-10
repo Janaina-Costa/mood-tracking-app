@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 
-import FormateWeekday from '../../utils/formatWeekDay';
+import FormattedDay from '../../utils/formatDay';
 
 interface IProps {
   userName: string;
@@ -9,7 +9,7 @@ interface IProps {
 export default function GreetingSection({ userName = '' }: IProps) {
   const prevDateRef = useRef('');
 
-  const today = FormateWeekday();
+  const today = FormattedDay();
 
   useEffect(() => {
     prevDateRef.current = today;

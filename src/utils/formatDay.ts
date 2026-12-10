@@ -1,4 +1,4 @@
-export default function FormateDay() {
+export default function FormattedDay() {
   const date = new Date().toLocaleString('pt-BR', {
     weekday: 'long',
     day: '2-digit',
