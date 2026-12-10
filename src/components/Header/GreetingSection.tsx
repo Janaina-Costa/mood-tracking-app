@@ -9,14 +9,7 @@ interface IProps {
 export default function GreetingSection({ userName = '' }: IProps) {
   const prevDateRef = useRef('');
 
-  const date = new Date().toLocaleString('pt-BR', {
-    weekday: 'long',
-    day: '2-digit',
-    month: 'long',
-    year: 'numeric',
-  });
-
-  const today = FormateWeekday(date);
+  const today = FormateWeekday();
 
   useEffect(() => {
     prevDateRef.current = today;
