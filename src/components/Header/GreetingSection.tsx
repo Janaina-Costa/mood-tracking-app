@@ -28,7 +28,7 @@ export default function GreetingSection({ userName = '' }: IProps) {
         </h3>
       </div>
       <div>
-        <span className="flex wrap-break-word text-center text-preset-6">
+        <span className="flex wrap-break-word text-center text-preset-6 text-neutral-600">
           {' '}
           {today}{' '}
         </span>
